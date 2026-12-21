@@ -1,0 +1,8 @@
+[
+  {"id":"valid-changing","records":[{"seq":10,"timeMs":0,"reading":40},{"seq":11,"timeMs":100,"reading":41},{"seq":12,"timeMs":200,"reading":40}],"expected":"RULE-MOVING"},
+  {"id":"valid-constant","records":[{"seq":10,"timeMs":0,"reading":40},{"seq":11,"timeMs":100,"reading":40},{"seq":12,"timeMs":200,"reading":40}],"expected":"RULE-CONSTANT"},
+  {"id":"lost-sequence","records":[{"seq":10,"timeMs":0,"reading":40},{"seq":13,"timeMs":300,"reading":40},{"seq":15,"timeMs":500,"reading":41}],"expected":"RULE-GAP","missing":3},
+  {"id":"duplicate-sequence","records":[{"seq":10,"timeMs":0,"reading":40},{"seq":11,"timeMs":100,"reading":41},{"seq":10,"timeMs":200,"reading":42}],"expected":"RULE-REPLAY"},
+  {"id":"clock-regression","records":[{"seq":10,"timeMs":0,"reading":40},{"seq":11,"timeMs":100,"reading":41},{"seq":12,"timeMs":50,"reading":42}],"expected":"RULE-ORDER"},
+  {"id":"absent-value","records":[{"seq":10,"timeMs":0,"reading":40},{"seq":11,"timeMs":100,"reading":null}],"expected":"RULE-INVALID"}
+]

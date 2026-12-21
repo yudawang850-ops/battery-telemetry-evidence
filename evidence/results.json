@@ -1,0 +1,200 @@
+{
+  "imageVerified": {
+    "verified": true,
+    "format": "v5-knowledge-image",
+    "version": 5,
+    "stateRoot": "sha256-3f5fadb9623379a431ae247ea3b9156f757a733b4c8ff8cf021df090ea67d989",
+    "commitDigest": "sha256-e29c2369ac5fa6df7c973ad89ebc24cbc88efd9e4b2529ce7154e4199c63255a"
+  },
+  "receiptCount": 6,
+  "rejectedWrongCaseBindings": 30,
+  "entries": [
+    {
+      "caseId": "valid-changing",
+      "classification": {
+        "rule": "RULE-MOVING"
+      },
+      "query": "telemetrymoving",
+      "evidenceText": "source: skills/moving/SKILL.md\nlocator: lines 5-7\n\n# telemetrymoving / RULE-MOVING\nWhen sequence numbers are contiguous, timestamps strictly increase and at least one value differs, label the synthetic log recorded-variable. This statement concerns recorded values only. It does not establish accuracy, safety, physical state or a service recommendation.",
+      "objectId": "sha256-839a8c9a7421e08a57eed13b60532a3e25d8f9a2bd7d2304dd6eb5baf3119c53",
+      "receiptId": "qr_1ed1588cc4a846f68f4c2e78",
+      "bundle": "valid-changing.receipt.json",
+      "verified": {
+        "ok": true,
+        "version": "knolo-receipt-bundle-v1",
+        "type": "openclaw-knolo-query-v1",
+        "receiptId": "qr_1ed1588cc4a846f68f4c2e78",
+        "byteSha256": "4833f6bb5c6534686a37b8ddd27d076a89e52ad37e12037a41085b95fbe8704e",
+        "stateRoot": "sha256-3f5fadb9623379a431ae247ea3b9156f757a733b4c8ff8cf021df090ea67d989",
+        "principal": "box:reader",
+        "redactedCaller": true,
+        "integrity": "record-and-replay",
+        "decision": "allow"
+      },
+      "cited": {
+        "version": "knolo-verified-answer-v1",
+        "bundleSha256": "sha256-c49211604a73f021a69e02536d590338f6e449bf34c413b4154f8ff50041664c",
+        "pack": {
+          "byteSha256": "4833f6bb5c6534686a37b8ddd27d076a89e52ad37e12037a41085b95fbe8704e",
+          "stateRoot": "sha256-3f5fadb9623379a431ae247ea3b9156f757a733b4c8ff8cf021df090ea67d989"
+        }
+      }
+    },
+    {
+      "caseId": "valid-constant",
+      "classification": {
+        "rule": "RULE-CONSTANT"
+      },
+      "query": "telemetryconstant",
+      "evidenceText": "source: skills/constant/SKILL.md\nlocator: lines 5-7\n\n# telemetryconstant / RULE-CONSTANT\nWhen sequence numbers and timestamps advance correctly and every recorded sample value is identical, label the interval recorded-constant. Do not infer a frozen sensor or a stable physical quantity from equality alone. Independent freshness checks would be needed for sensor-level conclusions.",
+      "objectId": "sha256-0dd412c767f55f0de43e69bdaeab9b947ceafba3cba0c761cbfc071c35d1047e",
+      "receiptId": "qr_40cb0e60497a45eaa82e7f7b",
+      "bundle": "valid-constant.receipt.json",
+      "verified": {
+        "ok": true,
+        "version": "knolo-receipt-bundle-v1",
+        "type": "openclaw-knolo-query-v1",
+        "receiptId": "qr_40cb0e60497a45eaa82e7f7b",
+        "byteSha256": "4833f6bb5c6534686a37b8ddd27d076a89e52ad37e12037a41085b95fbe8704e",
+        "stateRoot": "sha256-3f5fadb9623379a431ae247ea3b9156f757a733b4c8ff8cf021df090ea67d989",
+        "principal": "box:reader",
+        "redactedCaller": true,
+        "integrity": "record-and-replay",
+        "decision": "allow"
+      },
+      "cited": {
+        "version": "knolo-verified-answer-v1",
+        "bundleSha256": "sha256-9378c742ed8d7502d70122693c7c3c7ad618c8507bb513117b1aa24a82885944",
+        "pack": {
+          "byteSha256": "4833f6bb5c6534686a37b8ddd27d076a89e52ad37e12037a41085b95fbe8704e",
+          "stateRoot": "sha256-3f5fadb9623379a431ae247ea3b9156f757a733b4c8ff8cf021df090ea67d989"
+        }
+      }
+    },
+    {
+      "caseId": "lost-sequence",
+      "classification": {
+        "rule": "RULE-GAP",
+        "missing": 3
+      },
+      "query": "telemetrygap",
+      "evidenceText": "source: skills/gap/SKILL.md\nlocator: lines 5-7\n\n# telemetrygap / RULE-GAP\nWhen adjacent valid records have strictly increasing timestamps and sequence numbers jump by more than one, the synthetic stream has missing recorded sequence positions. Report the missing count as the sum of jumps minus one. Do not interpolate values or claim a vehicle fault. Missing positions in a file are an observation about the log, not a diagnosis.",
+      "objectId": "sha256-ab208cedd68012809782ea1275dd21c03ebd9d37c25b7103657c074dad529c80",
+      "receiptId": "qr_ea2c2dfd71924e8480f23968",
+      "bundle": "lost-sequence.receipt.json",
+      "verified": {
+        "ok": true,
+        "version": "knolo-receipt-bundle-v1",
+        "type": "openclaw-knolo-query-v1",
+        "receiptId": "qr_ea2c2dfd71924e8480f23968",
+        "byteSha256": "4833f6bb5c6534686a37b8ddd27d076a89e52ad37e12037a41085b95fbe8704e",
+        "stateRoot": "sha256-3f5fadb9623379a431ae247ea3b9156f757a733b4c8ff8cf021df090ea67d989",
+        "principal": "box:reader",
+        "redactedCaller": true,
+        "integrity": "record-and-replay",
+        "decision": "allow"
+      },
+      "cited": {
+        "version": "knolo-verified-answer-v1",
+        "bundleSha256": "sha256-1d3094794a91eed18414126514c168f94c38591a77107a97afc60e5e8a6aac56",
+        "pack": {
+          "byteSha256": "4833f6bb5c6534686a37b8ddd27d076a89e52ad37e12037a41085b95fbe8704e",
+          "stateRoot": "sha256-3f5fadb9623379a431ae247ea3b9156f757a733b4c8ff8cf021df090ea67d989"
+        }
+      }
+    },
+    {
+      "caseId": "duplicate-sequence",
+      "classification": {
+        "rule": "RULE-REPLAY"
+      },
+      "query": "telemetryreplay",
+      "evidenceText": "source: skills/replay/SKILL.md\nlocator: lines 5-7\n\n# telemetryreplay / RULE-REPLAY\nA repeated sequence number in this exercise is a duplicate or replay indicator even if the values differ. Do not join duplicate records as independent observations. Flag the repeated sequence and retain the original raw file. The rule does not identify the physical cause of repetition.",
+      "objectId": "sha256-4ae62e64ebc00703aa2c0304727b0fa0a2685e311bbe5873c1b460e787fab630",
+      "receiptId": "qr_e69d31a0b1d84c22946da3e5",
+      "bundle": "duplicate-sequence.receipt.json",
+      "verified": {
+        "ok": true,
+        "version": "knolo-receipt-bundle-v1",
+        "type": "openclaw-knolo-query-v1",
+        "receiptId": "qr_e69d31a0b1d84c22946da3e5",
+        "byteSha256": "4833f6bb5c6534686a37b8ddd27d076a89e52ad37e12037a41085b95fbe8704e",
+        "stateRoot": "sha256-3f5fadb9623379a431ae247ea3b9156f757a733b4c8ff8cf021df090ea67d989",
+        "principal": "box:reader",
+        "redactedCaller": true,
+        "integrity": "record-and-replay",
+        "decision": "allow"
+      },
+      "cited": {
+        "version": "knolo-verified-answer-v1",
+        "bundleSha256": "sha256-8944ce6d1473d00f92e2826f6b9cb0e81542c0be273707c47cc14ba6c26a0071",
+        "pack": {
+          "byteSha256": "4833f6bb5c6534686a37b8ddd27d076a89e52ad37e12037a41085b95fbe8704e",
+          "stateRoot": "sha256-3f5fadb9623379a431ae247ea3b9156f757a733b4c8ff8cf021df090ea67d989"
+        }
+      }
+    },
+    {
+      "caseId": "clock-regression",
+      "classification": {
+        "rule": "RULE-ORDER"
+      },
+      "query": "telemetryorder",
+      "evidenceText": "source: skills/order/SKILL.md\nlocator: lines 5-7\n\n# telemetryorder / RULE-ORDER\nFor this synthetic single-channel protocol, a decrease in sequence number or a timestamp that is not strictly increasing signals an ordering problem. Do not silently sort and erase evidence. The synthetic protocol has no wraparound, resets or clock corrections; a real collector would need explicit semantics for those.",
+      "objectId": "sha256-c6f1e5602864d391b77141c7bd58915784aae4180eabd2570b60ad5990d12a57",
+      "receiptId": "qr_887bc434a74f4be696b25b40",
+      "bundle": "clock-regression.receipt.json",
+      "verified": {
+        "ok": true,
+        "version": "knolo-receipt-bundle-v1",
+        "type": "openclaw-knolo-query-v1",
+        "receiptId": "qr_887bc434a74f4be696b25b40",
+        "byteSha256": "4833f6bb5c6534686a37b8ddd27d076a89e52ad37e12037a41085b95fbe8704e",
+        "stateRoot": "sha256-3f5fadb9623379a431ae247ea3b9156f757a733b4c8ff8cf021df090ea67d989",
+        "principal": "box:reader",
+        "redactedCaller": true,
+        "integrity": "record-and-replay",
+        "decision": "allow"
+      },
+      "cited": {
+        "version": "knolo-verified-answer-v1",
+        "bundleSha256": "sha256-f9503392828c677d1b50da9a132a9d7540cb6223a2528571184931860ccfa029",
+        "pack": {
+          "byteSha256": "4833f6bb5c6534686a37b8ddd27d076a89e52ad37e12037a41085b95fbe8704e",
+          "stateRoot": "sha256-3f5fadb9623379a431ae247ea3b9156f757a733b4c8ff8cf021df090ea67d989"
+        }
+      }
+    },
+    {
+      "caseId": "absent-value",
+      "classification": {
+        "rule": "RULE-INVALID"
+      },
+      "query": "telemetryinvalid",
+      "evidenceText": "source: skills/invalid/SKILL.md\nlocator: lines 5-7\n\n# telemetryinvalid / RULE-INVALID\nReject any record with missing fields, non-finite values, invalid integer sequence or invalid timestamp. At least two records are required to assess continuity. Never coerce missing or null values to zero or manufacture valid-looking samples. Return invalid-input rather than a physical diagnosis.",
+      "objectId": "sha256-f3f6a90d169e58fd6babde482a4111c3a6404366faa2875e4d0db44bf761503b",
+      "receiptId": "qr_c0073fb5d94e4f24bb073130",
+      "bundle": "absent-value.receipt.json",
+      "verified": {
+        "ok": true,
+        "version": "knolo-receipt-bundle-v1",
+        "type": "openclaw-knolo-query-v1",
+        "receiptId": "qr_c0073fb5d94e4f24bb073130",
+        "byteSha256": "4833f6bb5c6534686a37b8ddd27d076a89e52ad37e12037a41085b95fbe8704e",
+        "stateRoot": "sha256-3f5fadb9623379a431ae247ea3b9156f757a733b4c8ff8cf021df090ea67d989",
+        "principal": "box:reader",
+        "redactedCaller": true,
+        "integrity": "record-and-replay",
+        "decision": "allow"
+      },
+      "cited": {
+        "version": "knolo-verified-answer-v1",
+        "bundleSha256": "sha256-4fe75a0cfabe70908501174f998f5d79bf3b2b0afd90ce9a49e9ddda9e863d9b",
+        "pack": {
+          "byteSha256": "4833f6bb5c6534686a37b8ddd27d076a89e52ad37e12037a41085b95fbe8704e",
+          "stateRoot": "sha256-3f5fadb9623379a431ae247ea3b9156f757a733b4c8ff8cf021df090ea67d989"
+        }
+      }
+    }
+  ]
+}

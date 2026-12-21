@@ -1,0 +1,11 @@
+
+> battery-telemetry-evidence@1.0.0 verify
+> node scripts/verify.mjs
+
+VERIFIED valid-changing RULE-MOVING qr_1ed1588cc4a846f68f4c2e78
+VERIFIED valid-constant RULE-CONSTANT qr_40cb0e60497a45eaa82e7f7b
+VERIFIED lost-sequence RULE-GAP qr_ea2c2dfd71924e8480f23968
+VERIFIED duplicate-sequence RULE-REPLAY qr_e69d31a0b1d84c22946da3e5
+VERIFIED clock-regression RULE-ORDER qr_887bc434a74f4be696b25b40
+VERIFIED absent-value RULE-INVALID qr_c0073fb5d94e4f24bb073130
+6 receipts verified and cited; 30 wrong-case pairings rejected; 2 tamper probes rejected.
